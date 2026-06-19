@@ -1,0 +1,6 @@
+{
+  "name": "AI Reel & Shorts Maker",
+  "description": "An AI-powered content creation platform to generate professional, synchronized short-form videos from scripts or text prompts with voice-over, captions, and beat-synced music.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
